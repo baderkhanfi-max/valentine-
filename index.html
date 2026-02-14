@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Badr ❤️ Ch4rouq</title>
+<title>bader❤️ chr4roq ❤️‍🔥</title>
 
 <style>
 body {
     margin: 0;
     padding: 0;
     font-family: 'Arial', sans-serif;
-    background: linear-gradient(135deg, #ff9a9e, #ffc3a0);
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -28,7 +28,7 @@ body {
 }
 
 h1 {
-    color: #ff2e6e;
+    color: #ff4f81;
     font-size: 32px;
 }
 
@@ -39,7 +39,6 @@ p {
 
 .buttons {
     margin-top: 30px;
-    position: relative;
 }
 
 button {
@@ -49,15 +48,16 @@ button {
     border-radius: 30px;
     cursor: pointer;
     transition: 0.3s;
+    position: relative;
 }
 
 #yesBtn {
-    background-color: #ff2e6e;
+    background-color: #ff4f81;
     color: white;
 }
 
 #yesBtn:hover {
-    background-color: #ff0055;
+    background-color: #ff2e6e;
     transform: scale(1.1);
 }
 
@@ -66,22 +66,29 @@ button {
     color: #333;
     position: absolute;
 }
+
+.celebration {
+    position: fixed;
+    font-size: 40px;
+    animation: floatUp 3s linear forwards;
+}
+
+@keyframes floatUp {
+    0% { opacity: 1; transform: translateY(0); }
+    100% { opacity: 0; transform: translateY(-300px); }
+}
 </style>
 </head>
 
 <body>
 
 <div class="container">
-    <h1>Ch4rouq 7obi 💖</h1>
-    <p>
-        From the first moment, you became my happiness ✨<br>
-        You are my smile, my peace, and my heart ❤️<br><br>
-        Will you be my Valentine, and make this day unforgettable with me?<br>
-        — Badr 💌
-    </p>
+    <h1>Will You Be My Valentine? 💕</h1>
+    <p>You make my world brighter every single day ✨  
+    I can't imagine Valentine's Day without you 💖</p>
 
     <div class="buttons">
-        <button id="yesBtn">Yes Badr 😍</button>
+        <button id="yesBtn">Yes 💘</button>
         <button id="noBtn">No 😢</button>
     </div>
 </div>
@@ -99,4 +106,28 @@ noBtn.addEventListener("mouseover", function() {
 
 yesBtn.addEventListener("click", function() {
     document.body.innerHTML = `
-        <h1 style="color:white; font-size:50px;">SHE SAID YESSSS 💍
+        <h1 style="color:white; font-size:50px;">ch4roq hobi 😍 YES!!! 💍💖</h1>
+        <p style="color:white; font-size:24px;">Best Valentine's Day Ever 😍</p>
+    `;
+    document.body.style.background = "linear-gradient(135deg, #ff4f81, #ff9a9e)";
+    startCelebration();
+});
+
+function startCelebration() {
+    setInterval(() => {
+        const heart = document.createElement("div");
+        heart.classList.add("celebration");
+        heart.innerHTML = "💖";
+        heart.style.left = Math.random() * window.innerWidth + "px";
+        heart.style.top = window.innerHeight + "px";
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 3000);
+    }, 200);
+}
+</script>
+
+</body>
+</html>
